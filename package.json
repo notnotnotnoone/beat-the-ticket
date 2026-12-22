@@ -1,0 +1,9 @@
+{
+  "name": "worth-it",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "dev": "python -m http.server 5173"
+  }
+}
